@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jethro Rekot | Tech, Speaker, Writer</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">JETHRO REKOT</div>
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#extras">Extras</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Jethro Rekot</h1>
+    <p>Frontend Developer | Aspiring Speaker & Writer | Crafting Futuristic Web Experiences</p>
+    <div class="cta">
+      <a href="#about">Learn More</a>
+      <a href="#contact">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>
+    I’m a creative tech enthusiast blending coding, public speaking, and writing.  
+    Skilled in <strong>HTML, CSS, and JavaScript</strong>, I craft immersive and futuristic web experiences.  
+    I enjoy sharing knowledge and inspiring others, exploring the intersection of technology, creativity, and human expression.
+  </p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills-section">
+  <h2>My Skills</h2>
+  <div class="skills-container">
+    <div class="skills-category">
+      <h3>Front-End Development</h3>
+      <div class="skill-bar"><span style="width:95%">HTML5</span></div>
+      <div class="skill-bar"><span style="width:90%">CSS3</span></div>
+      <div class="skill-bar"><span style="width:85%">JavaScript</span></div>
+      <div class="skill-bar"><span style="width:80%">Responsive Design</span></div>
+      <div class="skill-bar"><span style="width:75%">Flexbox & Grid</span></div>
+    </div>
+    <div class="skills-category">
+      <h3>Writing & Communication</h3>
+      <div class="skill-bar"><span style="width:95%">Public Speaking</span></div>
+      <div class="skill-bar"><span style="width:90%">Technical Writing</span></div>
+      <div class="skill-bar"><span style="width:85%">Blogging</span></div>
+      <div class="skill-bar"><span style="width:80%">Storytelling</span></div>
+    </div>
+    <div class="skills-category">
+      <h3>Other Skills</h3>
+      <div class="skill-bar"><span style="width:80%">Git & GitHub</span></div>
+      <div class="skill-bar"><span style="width:70%">UI/UX Awareness</span></div>
+      <div class="skill-bar"><span style="width:65%">Basic Node.js</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Extras Section -->
+<section id="extras" class="extras">
+  <h2>Extras</h2>
+  <p>
+    I enjoy writing about technology, creativity, and personal growth.  
+    My talks and articles explore the intersection of tech and human expression, inspiring others to think beyond the ordinary.
+  </p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:jethrorekot@gmail.com">jethrorekot@gmail.com</a></p>
+  <div class="social-links">
+    <a href="https://github.com/jethrorekot" target="_blank">GitHub</a>
+    <a href="https://facebook.com/jethrorekot" target="_blank">Facebook</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  &copy; 2026 Jethro Rekot. All rights reserved.
+</footer>
+
+<!-- JS for Hamburger + Particles -->
+<script>
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('nav-links');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navLinks.classList.toggle('active');
+});
+
+/* Floating Neon Particles */
+for(let i=0;i<50;i++){
+  const p=document.createElement('div');
+  p.classList.add('particle');
+  p.style.width=`${Math.random()*5+2}px`;
+  p.style.height=p.style.width;
+  p.style.top=`${Math.random()*100}%`;
+  p.style.left=`${Math.random()*100}%`;
+  p.style.animation=`float ${Math.random()*10+5}s linear infinite`;
+  document.body.appendChild(p);
+}
+
+const style = document.createElement('style');
+style.innerHTML=`   
+@keyframes float {
+  0% {transform: translateY(0);}
+  50% {transform: translateY(-20px);}
+  100% {transform: translateY(0);}
+}`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>
